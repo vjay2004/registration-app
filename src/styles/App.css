@@ -1,0 +1,7 @@
+.App {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
